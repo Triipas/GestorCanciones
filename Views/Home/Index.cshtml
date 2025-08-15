@@ -1,0 +1,65 @@
+﻿@model IEnumerable<GestorCanciones.Models.Cancion>
+
+@{
+    ViewData["Title"] = "Gestor de Canciones";
+}
+
+<div class="container">
+    <h1 class="titulo-principal">🎵 Mi Biblioteca Musical</h1>
+    
+    @if (ViewBag.Error != null)
+    {
+        <div class="error-message">
+            @ViewBag.Error
+        </div>
+    }
+
+    <!-- Controles de filtrado -->
+    <div class="controles">
+        <div class="filtro-genero">
+            <label for="generoSelect">Filtrar por género:</label>
+            <select id="generoSelect">
+                <option value="">Todos los géneros</option>
+                @foreach (var genero in ViewBag.Generos)
+                {
+                    <option value="@genero">@genero</option>
+                }
+            </select>
+        </div>
+        
+        <div class="info-resultados">
+            <span id="contadorCanciones">@Model.Count() canciones</span>
+        </div>
+    </div>
+
+    <!-- Lista de canciones -->
+    <div id="listaCanciones" class="lista-canciones">
+        @foreach (var cancion in Model)
+        {
+            <div class="cancion" data-category="@cancion.Genero">
+                <div class="cancion-header">
+                    <h3 class="titulo">@cancion.Titulo</h3>
+                    <span class="genero-badge">@cancion.Genero</span>
+                </div>
+                <div class="cancion-info">
+                    <p class="artista-anio"><strong>@cancion.Artista</strong> - @cancion.Anio</p>
+                    <p class="album">📀 Álbum: @cancion.Album</p>
+                    <p class="duracion">⏱️ Duración: @cancion.Duracion</p>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Controles de paginación -->
+    <div id="paginacion" class="paginacion">
+        <button id="btnPrimera" class="btn-paginacion btn-navegacion">⏮️</button>
+        <button id="btnAnterior" class="btn-paginacion btn-navegacion">⬅️</button>
+        <div id="numerosPagina" class="numeros-pagina"></div>
+        <button id="btnSiguiente" class="btn-paginacion btn-navegacion">➡️</button>
+        <button id="btnUltima" class="btn-paginacion btn-navegacion">⏭️</button>
+    </div>
+
+    <div class="info-paginacion">
+        <span id="infoPagina"></span>
+    </div>
+</div>

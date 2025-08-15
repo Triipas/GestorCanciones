@@ -1,0 +1,939 @@
+[
+  {
+    "titulo": "Bohemian Rhapsody",
+    "artista": "Queen",
+    "album": "A Night at the Opera",
+    "anio": 1975,
+    "genero": "Rock",
+    "duracion": "5:55"
+  },
+  {
+    "titulo": "Hotel California",
+    "artista": "Eagles",
+    "album": "Hotel California",
+    "anio": 1976,
+    "genero": "Rock",
+    "duracion": "6:30"
+  },
+  {
+    "titulo": "Billie Jean",
+    "artista": "Michael Jackson",
+    "album": "Thriller",
+    "anio": 1982,
+    "genero": "Pop",
+    "duracion": "4:54"
+  },
+  {
+    "titulo": "Imagine",
+    "artista": "John Lennon",
+    "album": "Imagine",
+    "anio": 1971,
+    "genero": "Rock",
+    "duracion": "3:01"
+  },
+  {
+    "titulo": "Like a Rolling Stone",
+    "artista": "Bob Dylan",
+    "album": "Highway 61 Revisited",
+    "anio": 1965,
+    "genero": "Folk Rock",
+    "duracion": "6:13"
+  },
+  {
+    "titulo": "Sweet Child O' Mine",
+    "artista": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "anio": 1987,
+    "genero": "Rock",
+    "duracion": "5:03"
+  },
+  {
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "album": "Thriller",
+    "anio": 1982,
+    "genero": "Pop",
+    "duracion": "5:57"
+  },
+  {
+    "titulo": "Stairway to Heaven",
+    "artista": "Led Zeppelin",
+    "album": "Led Zeppelin IV",
+    "anio": 1971,
+    "genero": "Rock",
+    "duracion": "8:02"
+  },
+  {
+    "titulo": "Purple Haze",
+    "artista": "Jimi Hendrix",
+    "album": "Are You Experienced",
+    "anio": 1967,
+    "genero": "Rock",
+    "duracion": "2:50"
+  },
+  {
+    "titulo": "What's Going On",
+    "artista": "Marvin Gaye",
+    "album": "What's Going On",
+    "anio": 1971,
+    "genero": "Soul",
+    "duracion": "3:53"
+  },
+  {
+    "titulo": "Respect",
+    "artista": "Aretha Franklin",
+    "album": "I Never Loved a Man",
+    "anio": 1967,
+    "genero": "Soul",
+    "duracion": "2:28"
+  },
+  {
+    "titulo": "Good Vibrations",
+    "artista": "The Beach Boys",
+    "album": "Smiley Smile",
+    "anio": 1966,
+    "genero": "Pop",
+    "duracion": "3:39"
+  },
+  {
+    "titulo": "Johnny B. Goode",
+    "artista": "Chuck Berry",
+    "album": "Chuck Berry Is on Top",
+    "anio": 1958,
+    "genero": "Rock and Roll",
+    "duracion": "2:38"
+  },
+  {
+    "titulo": "Hey Jude",
+    "artista": "The Beatles",
+    "album": "The Beatles 1967-1970",
+    "anio": 1968,
+    "genero": "Rock",
+    "duracion": "7:11"
+  },
+  {
+    "titulo": "Smells Like Teen Spirit",
+    "artista": "Nirvana",
+    "album": "Nevermind",
+    "anio": 1991,
+    "genero": "Grunge",
+    "duracion": "5:01"
+  },
+  {
+    "titulo": "What'd I Say",
+    "artista": "Ray Charles",
+    "album": "The Genius of Ray Charles",
+    "anio": 1959,
+    "genero": "Soul",
+    "duracion": "6:25"
+  },
+  {
+    "titulo": "Light My Fire",
+    "artista": "The Doors",
+    "album": "The Doors",
+    "anio": 1967,
+    "genero": "Rock",
+    "duracion": "7:06"
+  },
+  {
+    "titulo": "Born to Run",
+    "artista": "Bruce Springsteen",
+    "album": "Born to Run",
+    "anio": 1975,
+    "genero": "Rock",
+    "duracion": "4:30"
+  },
+  {
+    "titulo": "Be My Baby",
+    "artista": "The Ronettes",
+    "album": "Presenting the Fabulous Ronettes",
+    "anio": 1963,
+    "genero": "Pop",
+    "duracion": "2:38"
+  },
+  {
+    "titulo": "I Can't Get No Satisfaction",
+    "artista": "The Rolling Stones",
+    "album": "Out of Our Heads",
+    "anio": 1965,
+    "genero": "Rock",
+    "duracion": "3:43"
+  },
+    {
+    "titulo": "Take On Me",
+    "artista": "a-ha",
+    "album": "Hunting High and Low",
+    "anio": 1985,
+    "genero": "Synthpop",
+    "duracion": "3:46"
+  },
+  {
+    "titulo": "Blue Monday",
+    "artista": "New Order",
+    "album": "Power, Corruption & Lies",
+    "anio": 1983,
+    "genero": "New Wave",
+    "duracion": "7:29"
+  },
+  {
+    "titulo": "Bésame Mucho",
+    "artista": "Consuelo Velázquez",
+    "album": "Single",
+    "anio": 1940,
+    "genero": "Bolero",
+    "duracion": "3:00"
+  },
+  {
+    "titulo": "Volare",
+    "artista": "Domenico Modugno",
+    "album": "Nel Blu Dipinto Di Blu",
+    "anio": 1958,
+    "genero": "Canzone Italiana",
+    "duracion": "3:31"
+  },
+  {
+    "titulo": "El Rey",
+    "artista": "Vicente Fernández",
+    "album": "El Rey",
+    "anio": 1974,
+    "genero": "Ranchera",
+    "duracion": "3:00"
+  },
+  {
+    "titulo": "Ai Se Eu Te Pego",
+    "artista": "Michel Teló",
+    "album": "Na Balada",
+    "anio": 2011,
+    "genero": "Sertanejo",
+    "duracion": "2:46"
+  },
+  {
+    "titulo": "Gangnam Style",
+    "artista": "PSY",
+    "album": "PSY 6 (Six Rules), Part 1",
+    "anio": 2012,
+    "genero": "K-pop",
+    "duracion": "3:39"
+  },
+  {
+    "titulo": "Zitti e buoni",
+    "artista": "Måneskin",
+    "album": "Teatro d'ira: Vol. I",
+    "anio": 2021,
+    "genero": "Rock Alternativo",
+    "duracion": "3:14"
+  },
+  {
+    "titulo": "Cumbia sobre el río",
+    "artista": "Celso Piña",
+    "album": "Barrio Bravo",
+    "anio": 2001,
+    "genero": "Cumbia",
+    "duracion": "4:30"
+  },
+  {
+    "titulo": "La Bikina",
+    "artista": "Luis Miguel",
+    "album": "Vivo",
+    "anio": 2000,
+    "genero": "Mariachi",
+    "duracion": "3:36"
+  },
+  {
+    "titulo": "Tamacun",
+    "artista": "Rodrigo y Gabriela",
+    "album": "Rodrigo y Gabriela",
+    "anio": 2006,
+    "genero": "Flamenco Fusión",
+    "duracion": "3:25"
+  },
+  {
+    "titulo": "Electric Feel",
+    "artista": "MGMT",
+    "album": "Oracular Spectacular",
+    "anio": 2007,
+    "genero": "Indie Pop",
+    "duracion": "3:49"
+  },
+  {
+    "titulo": "Hoppípolla",
+    "artista": "Sigur Rós",
+    "album": "Takk...",
+    "anio": 2005,
+    "genero": "Post-Rock",
+    "duracion": "4:28"
+  },
+  {
+    "titulo": "Get Lucky",
+    "artista": "Daft Punk ft. Pharrell Williams",
+    "album": "Random Access Memories",
+    "anio": 2013,
+    "genero": "Disco",
+    "duracion": "6:09"
+  },
+  {
+    "titulo": "HUMBLE.",
+    "artista": "Kendrick Lamar",
+    "album": "DAMN.",
+    "anio": 2017,
+    "genero": "Hip Hop",
+    "duracion": "2:57"
+  },
+  {
+    "titulo": "Rolling in the Deep",
+    "artista": "Adele",
+    "album": "21",
+    "anio": 2010,
+    "genero": "Soul",
+    "duracion": "3:48"
+  },
+  {
+    "titulo": "Enter Sandman",
+    "artista": "Metallica",
+    "album": "Metallica",
+    "anio": 1991,
+    "genero": "Metal",
+    "duracion": "5:31"
+  },
+  {
+    "titulo": "Take Five",
+    "artista": "Dave Brubeck",
+    "album": "Time Out",
+    "anio": 1959,
+    "genero": "Jazz",
+    "duracion": "5:24"
+  },
+  {
+    "titulo": "Shape of You",
+    "artista": "Ed Sheeran",
+    "album": "÷",
+    "anio": 2017,
+    "genero": "Pop",
+    "duracion": "3:53"
+  },
+  {
+    "titulo": "Hotel California",
+    "artista": "Eagles",
+    "album": "Hotel California",
+    "anio": 1976,
+    "genero": "Rock",
+    "duracion": "6:30"
+  },
+  {
+    "titulo": "Rolling in the Deep",
+    "artista": "Adele",
+    "album": "21",
+    "anio": 2010,
+    "genero": "Soul",
+    "duracion": "3:48"
+  },
+  {
+    "titulo": "Imagine",
+    "artista": "John Lennon",
+    "album": "Imagine",
+    "anio": 1971,
+    "genero": "Soft Rock",
+    "duracion": "3:03"
+  },
+  {
+    "titulo": "Lose Yourself",
+    "artista": "Eminem",
+    "album": "8 Mile",
+    "anio": 2002,
+    "genero": "Rap",
+    "duracion": "5:26"
+  },
+  {
+    "titulo": "La Cumparsita",
+    "artista": "Carlos Gardel",
+    "album": "La Cumparsita",
+    "anio": 1916,
+    "genero": "Tango",
+    "duracion": "3:15"
+  },
+  {
+    "titulo": "Despacito",
+    "artista": "Luis Fonsi ft. Daddy Yankee",
+    "album": "Vida",
+    "anio": 2017,
+    "genero": "Reggaetón",
+    "duracion": "3:47"
+  },
+  {
+    "titulo": "Take Five",
+    "artista": "The Dave Brubeck Quartet",
+    "album": "Time Out",
+    "anio": 1959,
+    "genero": "Jazz",
+    "duracion": "5:24"
+  },
+  {
+    "titulo": "Enter Sandman",
+    "artista": "Metallica",
+    "album": "Metallica",
+    "anio": 1991,
+    "genero": "Heavy Metal",
+    "duracion": "5:32"
+  },
+  {
+    "titulo": "One Dance",
+    "artista": "Drake",
+    "album": "Views",
+    "anio": 2016,
+    "genero": "Afrobeats",
+    "duracion": "2:54"
+  },
+  {
+    "titulo": "Hound Dog",
+    "artista": "Elvis Presley",
+    "album": "Elvis Presley",
+    "anio": 1956,
+    "genero": "Rock and Roll",
+    "duracion": "2:15"
+  },
+  {
+    "titulo": "No Woman, No Cry",
+    "artista": "Bob Marley & The Wailers",
+    "album": "Natty Dread",
+    "anio": 1974,
+    "genero": "Reggae",
+    "duracion": "4:05"
+  },
+  {
+    "titulo": "Clocks",
+    "artista": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "anio": 2002,
+    "genero": "Alternative Rock",
+    "duracion": "5:07"
+  },
+  {
+    "titulo": "Blinding Lights",
+    "artista": "The Weeknd",
+    "album": "After Hours",
+    "anio": 2019,
+    "genero": "Synthpop",
+    "duracion": "3:20"
+  },
+  {
+    "titulo": "Gangnam Style",
+    "artista": "PSY",
+    "album": "Psy 6 (Six Rules), Part 1",
+    "anio": 2012,
+    "genero": "K-Pop",
+    "duracion": "3:39"
+  },
+  {
+    "titulo": "My Heart Will Go On",
+    "artista": "Céline Dion",
+    "album": "Let's Talk About Love",
+    "anio": 1997,
+    "genero": "Pop",
+    "duracion": "4:40"
+  },
+  {
+    "titulo": "Highway to Hell",
+    "artista": "AC/DC",
+    "album": "Highway to Hell",
+    "anio": 1979,
+    "genero": "Hard Rock",
+    "duracion": "3:28"
+  },
+  {
+    "titulo": "Sweet Child o' Mine",
+    "artista": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "anio": 1987,
+    "genero": "Hard Rock",
+    "duracion": "5:56"
+  },
+  {
+    "titulo": "Stayin' Alive",
+    "artista": "Bee Gees",
+    "album": "Saturday Night Fever",
+    "anio": 1977,
+    "genero": "Disco",
+    "duracion": "4:45"
+  },
+  {
+    "titulo": "Someone Like You",
+    "artista": "Adele",
+    "album": "21",
+    "anio": 2011,
+    "genero": "Soul",
+    "duracion": "4:45"
+  },
+  {
+    "titulo": "Stairway to Heaven",
+    "artista": "Led Zeppelin",
+    "album": "Led Zeppelin IV",
+    "anio": 1971,
+    "genero": "Rock",
+    "duracion": "8:02"
+  },
+  {
+    "titulo": "What a Wonderful World",
+    "artista": "Louis Armstrong",
+    "album": "What a Wonderful World",
+    "anio": 1967,
+    "genero": "Jazz",
+    "duracion": "2:21"
+  },
+  {
+    "titulo": "I Will Always Love You",
+    "artista": "Whitney Houston",
+    "album": "The Bodyguard",
+    "anio": 1992,
+    "genero": "R&B",
+    "duracion": "4:31"
+  },
+  {
+    "titulo": "Wonderwall",
+    "artista": "Oasis",
+    "album": "(What's the Story) Morning Glory?",
+    "anio": 1995,
+    "genero": "Britpop",
+    "duracion": "4:18"
+  },
+  {
+    "titulo": "Hey Jude",
+    "artista": "The Beatles",
+    "album": "Hey Jude",
+    "anio": 1968,
+    "genero": "Rock",
+    "duracion": "7:11"
+  },
+  {
+    "titulo": "Uptown Funk",
+    "artista": "Mark Ronson ft. Bruno Mars",
+    "album": "Uptown Special",
+    "anio": 2014,
+    "genero": "Funk",
+    "duracion": "4:30"
+  },
+  {
+    "titulo": "Back in Black",
+    "artista": "AC/DC",
+    "album": "Back in Black",
+    "anio": 1980,
+    "genero": "Hard Rock",
+    "duracion": "4:15"
+  },
+  {
+    "titulo": "Hallelujah",
+    "artista": "Leonard Cohen",
+    "album": "Various Positions",
+    "anio": 1984,
+    "genero": "Folk",
+    "duracion": "4:39"
+  },
+  {
+    "titulo": "Poker Face",
+    "artista": "Lady Gaga",
+    "album": "The Fame",
+    "anio": 2008,
+    "genero": "Pop",
+    "duracion": "3:57"
+  },
+  {
+    "titulo": "All Star",
+    "artista": "Smash Mouth",
+    "album": "Astro Lounge",
+    "anio": 1999,
+    "genero": "Alternative Rock",
+    "duracion": "3:20"
+  },
+  {
+    "titulo": "Viva La Vida",
+    "artista": "Coldplay",
+    "album": "Viva La Vida or Death and All His Friends",
+    "anio": 2008,
+    "genero": "Alternative Rock",
+    "duracion": "4:04"
+  },
+  {
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "album": "Thriller",
+    "anio": 1982,
+    "genero": "Pop",
+    "duracion": "5:57"
+  },
+  {
+    "titulo": "Livin' on a Prayer",
+    "artista": "Bon Jovi",
+    "album": "Slippery When Wet",
+    "anio": 1986,
+    "genero": "Rock",
+    "duracion": "4:09"
+  },
+  {
+    "titulo": "Bad Guy",
+    "artista": "Billie Eilish",
+    "album": "When We All Fall Asleep, Where Do We Go?",
+    "anio": 2019,
+    "genero": "Pop",
+    "duracion": "3:14"
+  },
+  {
+    "titulo": "Sultans of Swing",
+    "artista": "Dire Straits",
+    "album": "Dire Straits",
+    "anio": 1978,
+    "genero": "Rock",
+    "duracion": "5:47"
+  },
+  {
+    "titulo": "Seven Nation Army",
+    "artista": "The White Stripes",
+    "album": "Elephant",
+    "anio": 2003,
+    "genero": "Alternative Rock",
+    "duracion": "3:52"
+  },
+  {
+    "titulo": "Radioactive",
+    "artista": "Imagine Dragons",
+    "album": "Night Visions",
+    "anio": 2012,
+    "genero": "Alternative Rock",
+    "duracion": "3:06"
+  },
+  {
+    "titulo": "Born to Run",
+    "artista": "Bruce Springsteen",
+    "album": "Born to Run",
+    "anio": 1975,
+    "genero": "Rock",
+    "duracion": "4:30"
+  },
+  {
+    "titulo": "Every Breath You Take",
+    "artista": "The Police",
+    "album": "Synchronicity",
+    "anio": 1983,
+    "genero": "Pop Rock",
+    "duracion": "4:13"
+  },
+  {
+    "titulo": "Firework",
+    "artista": "Katy Perry",
+    "album": "Teenage Dream",
+    "anio": 2010,
+    "genero": "Pop",
+    "duracion": "3:48"
+  },
+  {
+    "titulo": "Respect",
+    "artista": "Aretha Franklin",
+    "album": "I Never Loved a Man the Way I Love You",
+    "anio": 1967,
+    "genero": "Soul",
+    "duracion": "2:28"
+  },
+  {
+    "titulo": "Smooth",
+    "artista": "Santana ft. Rob Thomas",
+    "album": "Supernatural",
+    "anio": 1999,
+    "genero": "Latin Rock",
+    "duracion": "4:56"
+  },
+  {
+    "titulo": "Shake It Off",
+    "artista": "Taylor Swift",
+    "album": "1989",
+    "anio": 2014,
+    "genero": "Pop",
+    "duracion": "3:39"
+  },
+  {
+    "titulo": "Killing in the Name",
+    "artista": "Rage Against the Machine",
+    "album": "Rage Against the Machine",
+    "anio": 1992,
+    "genero": "Rap Metal",
+    "duracion": "5:14"
+  },
+  {
+    "titulo": "Toxic",
+    "artista": "Britney Spears",
+    "album": "In the Zone",
+    "anio": 2003,
+    "genero": "Pop",
+    "duracion": "3:19"
+  },
+  {
+    "titulo": "Creep",
+    "artista": "Radiohead",
+    "album": "Pablo Honey",
+    "anio": 1993,
+    "genero": "Alternative Rock",
+    "duracion": "3:56"
+  },
+  {
+    "titulo": "Superstition",
+    "artista": "Stevie Wonder",
+    "album": "Talking Book",
+    "anio": 1972,
+    "genero": "Funk",
+    "duracion": "4:26"
+  },
+  {
+    "titulo": "Zombie",
+    "artista": "The Cranberries",
+    "album": "No Need to Argue",
+    "anio": 1994,
+    "genero": "Alternative Rock",
+    "duracion": "5:06"
+  },
+  {
+    "titulo": "Light My Fire",
+    "artista": "The Doors",
+    "album": "The Doors",
+    "anio": 1967,
+    "genero": "Psychedelic Rock",
+    "duracion": "7:08"
+  },
+  {
+    "titulo": "Paint It Black",
+    "artista": "The Rolling Stones",
+    "album": "Aftermath",
+    "anio": 1966,
+    "genero": "Rock",
+    "duracion": "3:45"
+  },
+  {
+    "titulo": "Lose Control",
+    "artista": "Missy Elliott ft. Ciara & Fatman Scoop",
+    "album": "The Cookbook",
+    "anio": 2005,
+    "genero": "Hip-Hop",
+    "duracion": "3:46"
+  },
+  {
+    "titulo": "Beat It",
+    "artista": "Michael Jackson",
+    "album": "Thriller",
+    "anio": 1982,
+    "genero": "Pop Rock",
+    "duracion": "4:18"
+  },
+  {
+    "titulo": "All of Me",
+    "artista": "John Legend",
+    "album": "Love in the Future",
+    "anio": 2013,
+    "genero": "R&B",
+    "duracion": "4:29"
+  },
+  {
+    "titulo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "album": "Meet the Beatles!",
+    "anio": 1963,
+    "genero": "Rock",
+    "duracion": "2:24"
+  },
+  {
+    "titulo": "The Sound of Silence",
+    "artista": "Simon & Garfunkel",
+    "album": "Wednesday Morning, 3 A.M.",
+    "anio": 1964,
+    "genero": "Folk Rock",
+    "duracion": "3:05"
+  },
+  {
+    "titulo": "Rolling Stone",
+    "artista": "Muddy Waters",
+    "album": "The Best of Muddy Waters",
+    "anio": 1950,
+    "genero": "Blues",
+    "duracion": "3:07"
+  },
+  {
+    "titulo": "Eleanor Rigby",
+    "artista": "The Beatles",
+    "album": "Revolver",
+    "anio": 1966,
+    "genero": "Baroque Pop",
+    "duracion": "2:08"
+  },
+  {
+    "titulo": "Shallow",
+    "artista": "Lady Gaga & Bradley Cooper",
+    "album": "A Star Is Born",
+    "anio": 2018,
+    "genero": "Pop",
+    "duracion": "3:37"
+  },
+  {
+    "titulo": "Heroes",
+    "artista": "David Bowie",
+    "album": "Heroes",
+    "anio": 1977,
+    "genero": "Art Rock",
+    "duracion": "6:07"
+  },
+  {
+    "titulo": "Hips Don't Lie",
+    "artista": "Shakira ft. Wyclef Jean",
+    "album": "Oral Fixation, Vol. 2",
+    "anio": 2006,
+    "genero": "Latin Pop",
+    "duracion": "3:38"
+  },
+  {
+    "titulo": "Californication",
+    "artista": "Red Hot Chili Peppers",
+    "album": "Californication",
+    "anio": 1999,
+    "genero": "Alternative Rock",
+    "duracion": "5:21"
+  },
+  {
+    "titulo": "Gimme Shelter",
+    "artista": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "anio": 1969,
+    "genero": "Rock",
+    "duracion": "4:31"
+  },
+  {
+    "titulo": "Don't Stop Believin'",
+    "artista": "Journey",
+    "album": "Escape",
+    "anio": 1981,
+    "genero": "Rock",
+    "duracion": "4:10"
+  },
+  {
+    "titulo": "My Girl",
+    "artista": "The Temptations",
+    "album": "The Temptations Sing Smokey",
+    "anio": 1965,
+    "genero": "Soul",
+    "duracion": "2:45"
+  },
+  {
+    "titulo": "I Gotta Feeling",
+    "artista": "The Black Eyed Peas",
+    "album": "The E.N.D.",
+    "anio": 2009,
+    "genero": "Pop",
+    "duracion": "4:49"
+  },
+  {
+    "titulo": "I Wanna Dance with Somebody",
+    "artista": "Whitney Houston",
+    "album": "Whitney",
+    "anio": 1987,
+    "genero": "Pop",
+    "duracion": "4:51"
+  },
+  {
+    "titulo": "Yesterday",
+    "artista": "The Beatles",
+    "album": "Help!",
+    "anio": 1965,
+    "genero": "Pop Rock",
+    "duracion": "2:05"
+  },
+  {
+    "titulo": "Royals",
+    "artista": "Lorde",
+    "album": "Pure Heroine",
+    "anio": 2013,
+    "genero": "Electropop",
+    "duracion": "3:10"
+  },
+  {
+    "titulo": "Le Freak",
+    "artista": "Chic",
+    "album": "C'est Chic",
+    "anio": 1978,
+    "genero": "Disco",
+    "duracion": "5:31"
+  },
+  {
+    "titulo": "Hotline Bling",
+    "artista": "Drake",
+    "album": "Views",
+    "anio": 2016,
+    "genero": "R&B",
+    "duracion": "4:27"
+  },
+  {
+    "titulo": "Blue Monday",
+    "artista": "New Order",
+    "album": "Power, Corruption & Lies",
+    "anio": 1983,
+    "genero": "Synthpop",
+    "duracion": "7:29"
+  },
+  {
+    "titulo": "Sweet Home Alabama",
+    "artista": "Lynyrd Skynyrd",
+    "album": "Second Helping",
+    "anio": 1974,
+    "genero": "Southern Rock",
+    "duracion": "4:43"
+  },
+  {
+    "titulo": "Satisfaction",
+    "artista": "The Rolling Stones",
+    "album": "Out of Our Heads",
+    "anio": 1965,
+    "genero": "Rock",
+    "duracion": "3:43"
+  },
+  {
+    "titulo": "In the End",
+    "artista": "Linkin Park",
+    "album": "Hybrid Theory",
+    "anio": 2000,
+    "genero": "Nu Metal",
+    "duracion": "3:36"
+  },
+  {
+    "titulo": "Stronger",
+    "artista": "Kanye West",
+    "album": "Graduation",
+    "anio": 2007,
+    "genero": "Hip-Hop",
+    "duracion": "5:12"
+  },
+  {
+    "titulo": "Let It Be",
+    "artista": "The Beatles",
+    "album": "Let It Be",
+    "anio": 1970,
+    "genero": "Rock",
+    "duracion": "4:03"
+  },
+  {
+    "titulo": "American Pie",
+    "artista": "Don McLean",
+    "album": "American Pie",
+    "anio": 1971,
+    "genero": "Folk Rock",
+    "duracion": "8:33"
+  },
+  {
+    "titulo": "Boogie Wonderland",
+    "artista": "Earth, Wind & Fire with The Emotions",
+    "album": "I Am",
+    "anio": 1979,
+    "genero": "Disco",
+    "duracion": "4:48"
+  },
+  {
+    "titulo": "Time After Time",
+    "artista": "Cyndi Lauper",
+    "album": "She's So Unusual",
+    "anio": 1983,
+    "genero": "Pop",
+    "duracion": "4:03"
+  }
+
+]
